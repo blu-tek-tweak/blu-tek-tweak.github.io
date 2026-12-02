@@ -162,15 +162,16 @@ SHA512: c4dd442f3ad1cf96932dfdded8ba1b928b626d52401630b4a892a486dd5c1171ffe04bce
 Package: com.blu-tek
 Name: 27Calculator
 Description: Liquid (Gl)ass for the stock iOS 16 Calculator keypad.
-Maintainer: Nicholas
+Author: blu_tek
+Maintainer: blu_tek
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0), dylv.liquidass (>= 0.1.2t+r2)
 Architecture: iphoneos-arm64
-Version: 1.1.3
+Version: 1.1.4
 Installed-Size: 336
-Filename: pools/letterc/com.blu-tek_1.1.3_iphoneos-arm64.deb
-Size: 15790
-MD5Sum: b1a0d4a72d2b4a6ec1b18422cf232ee6
-SHA1: fbfe9987b28a22afa8b59fa8d16b788c86a258dc
-SHA256: 4355152fbf478ee23643e23bf971a8a7c07fb9f93f3ea511fcca81a73b9c971d
-SHA512: bbb4f7f054f16e7f2c3b399108f3a5b32e9adf7a0a4bdd6bc16476ca839f4c18c9159049a88e13835550fed4f5e01aec566aa48098e4ecac4858b58134047a62
+Filename: pools/letterc/com.blu-tek_1.1.4_iphoneos-arm64.deb
+Size: 15728
+MD5Sum: 23d198b81009b1a723b36ae7058cf8e7
+SHA1: 90e309f71af9e1516f7b0fad6502b81bb3e76e0c
+SHA256: 394ca318d258b44859a4d310fd35f37cdf2d89d0b7b867aac5f1de0b6d72b50f
+SHA512: c8e026aa1d02dae11d438c3552678106c00843b4a193f33c6dcb8b59e952d02fc87cebab7330655e527b4cf031dfeeb17fc2802237b13104dadfd7ba2b4b2f39
