@@ -194,3 +194,20 @@ MD5Sum: 8be81ea619ba033a0f5317a61e33b0a7
 SHA1: 705313dfa79fd533c30e51b95c576e7dda88a028
 SHA256: 1f632e88b6f126ebbe073ccf47799555b33a6576ba1fbbfcfac298f4c88e35ea
 SHA512: 2ab65b63c67465740c86a8c648fa4e0cc4d292492244155050549591279337ccc86aafda28f947ead2eafe424592a182fc9943d473c8e56cea1b3e8e98a57463
+
+Package: com.blu-tek.27av
+Name: 27AV
+Description: Liquid (Gl)ass and elastic motion for the native iOS 16 video player buttons.
+Author: blu_tek
+Maintainer: blu_tek
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0), dylv.liquidass (>= 0.1.2t+r2)
+Architecture: iphoneos-arm64
+Version: 1.0.17
+Installed-Size: 204
+Filename: pools/letterc/com.blu-tek.27av_1.0.17_iphoneos-arm64.deb
+Size: 14724
+MD5Sum: 9a326d07fdc0b12cb115a588637d5aa6
+SHA1: 595f0eb5f68849ff5537ed9da0de195fd93a8743
+SHA256: 301eb4374863823e8fec75ac816acd0082240e47b65c83ac6ec542c9ba2090c5
+SHA512: ec331661b59b35e84185956369259f639258d3954232dcda067f9ed0a7a02054da5d1c36e5595133189e3a571d9e62ccf05529394abe447323dd435e376afb9f
