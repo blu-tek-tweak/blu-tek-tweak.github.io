@@ -159,19 +159,38 @@ SHA1: c17ac598290d039ad04fcb171a9c0c72917d443e
 SHA256: 572ec9f7b00bf5fcfa267cf64441810262739f346d97ea3628b27fd79a4bf289
 SHA512: c4dd442f3ad1cf96932dfdded8ba1b928b626d52401630b4a892a486dd5c1171ffe04bce3e0492e45e5e86d9fd8c0dac1b47cef7b29dfa3a947b54b61ab8245f
 
-Package: com.blu-tek
-Name: 27Calculator
-Description: Liquid (Gl)ass for the stock iOS 16 Calculator keypad.
-Author: blu_tek
-Maintainer: blu_tek
+Package: com.blu-tek.27av
+Name: 27AV
+Description: Liquid (Gl)ass and elastic motion for the native iOS 16 video player buttons.
+Author: blu-tek
+Maintainer: blu-tek
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0), dylv.liquidass (>= 0.1.2t+r2)
 Architecture: iphoneos-arm64
-Version: 1.1.4
-Installed-Size: 336
-Filename: pools/letterc/com.blu-tek_1.1.4_iphoneos-arm64.deb
-Size: 15728
-MD5Sum: 23d198b81009b1a723b36ae7058cf8e7
-SHA1: 90e309f71af9e1516f7b0fad6502b81bb3e76e0c
-SHA256: 394ca318d258b44859a4d310fd35f37cdf2d89d0b7b867aac5f1de0b6d72b50f
-SHA512: c8e026aa1d02dae11d438c3552678106c00843b4a193f33c6dcb8b59e952d02fc87cebab7330655e527b4cf031dfeeb17fc2802237b13104dadfd7ba2b4b2f39
+Version: 1.0.9
+Installed-Size: 204
+Filename: pools/letterc/com.blu-tek.27av_1.0.9_iphoneos-arm64.deb
+Size: 14108
+MD5Sum: 05c3413a1b5846afed51df66ffa9e9d2
+SHA1: 8b9be7954d2681a95e5525b30b7ad123963713f2
+SHA256: d08bdf7290d0e4257dbfb02215b2aab74d8e33ca71e4b28f44b8d9f93f6c3916
+SHA512: 908e92a0564976df28a70a5451fa7c9c479be81b41ffda0fb5e1d559747b2781d802a83b7cdb8bbf9bbc716311285078a7f8371ec6a5140b3685f488a97f820b
+
+Package: com.blu-tek.27calculator
+Name: 27Calculator
+Description: Liquid (Gl)ass for the stock iOS 16 Calculator keypad.
+Author: blu-tek
+Maintainer: blu-tek
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0), dylv.liquidass (>= 0.1.2t+r2)
+Conflicts: com.blu-tek
+Replaces: com.blu-tek
+Architecture: iphoneos-arm64
+Version: 1.1.9
+Installed-Size: 172
+Filename: pools/letterc/com.blu-tek.27calculator_1.1.9_iphoneos-arm64.deb
+Size: 12604
+MD5Sum: 16bc56ec3248b1e233c865cd271d6238
+SHA1: 03ae7ee8fd640549258775c3ad06436e433dee7f
+SHA256: 09eaa92249b30163fc54691a64bb92aaa0aab27f826e83329e8166bb68d828e5
+SHA512: 684460ca950dacd30a038a18ce445a0ace685abe56798faada06b8ed42cb3f5d2f568fd20853f5f2925f605c606dfbb95753f28fca98e51027cdb7b008e0e4d7
