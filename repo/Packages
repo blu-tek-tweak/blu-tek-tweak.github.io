@@ -249,3 +249,21 @@ MD5Sum: 7c7e6096ea45e4b7774a45a22dd324d5
 SHA1: af06d6e4c3c63b839a88ec4b20bbdb78596a38da
 SHA256: fcdc2c3c3ac54cd27d6ca34ef2bc46b05be4feb6bddf87b863b7532502850d8c
 SHA512: d861fb37c01e592d49143728024cc5283283fd544470b07248d7ed8f2bf90fa419c9b35c9a6f16705ed5952e74ca356697a42f5a9b315cb7ba4e588c43eeb710
+
+Package: blu-tek.liquidass.phone-keypad
+Name: 27Phone
+Description: Liquid (Gl)ass and elastic motion for the stock Phone keypad.
+Maintainer: blu_tek
+Author: blu_tek
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), dylv.liquidass | com.ngkhoi.liquidass27 | ngkhoi.liquidass27 | ngkhoi.liquidass
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Installed-Size: 204
+Filename: pools/letterc/blu-tek.liquidass.phone-keypad_1.0.8_iphoneos-arm64.deb
+Size: 18176
+MD5Sum: dae4d374912dd78f04fe8a21f1c45597
+SHA1: 35647288d7c1a4206bebd93482e02767ba3f9dff
+SHA256: 3f0aa21ac73e9dd63e41a1dfa44be177a85a84f4000bfd645a5966d4f1daa84b
+SHA512: 452e07b4a36ae705ca5df6dd06d5b9381909d804bbc5dc55e40a63521dbc559f1361080fd108018505fc73c0bfc456d3b9b64be5dd7894c7f3ad0eafc5431b06
